@@ -23,6 +23,6 @@ report:
 	quarto render report/surveillance_report.qmd
 
 dashboard:
-	$(PYTHON) -m streamlit run dashboard/app.py --server.headless true --server.port 8501
+	bash scripts/start_dashboard.sh
 
 all: pipeline test analysis

@@ -53,6 +53,14 @@ Equivalent dashboard command:
 streamlit run dashboard/app.py
 ```
 
+Hosted start command, which reads `PORT` when the platform sets it:
+
+```bash
+bash scripts/start_dashboard.sh
+```
+
+The dashboard reads the committed files in `data/processed/`. It does not download source data at startup.
+
 ## How to reproduce the analysis
 
 System requirements: Python 3.12, and R 4.3 or later with `ggplot2`, `dplyr`, `readr`, `sf`, `jsonlite` and `MASS` for the R analysis. Quarto is needed only to re-render the report. The rendered HTML report is already committed.
