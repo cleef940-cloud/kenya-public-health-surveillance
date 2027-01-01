@@ -4,7 +4,5 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 PORT="${PORT:-8501}"
-exec python3 -m streamlit run dashboard/app.py \
-  --server.headless true \
-  --server.address 0.0.0.0 \
-  --server.port "${PORT}"
+# Hosted Python runtimes load the ASGI object in app.py. Local runs use the same object.
+exec python3 -m uvicorn app:app --host 0.0.0.0 --port "${PORT}"
