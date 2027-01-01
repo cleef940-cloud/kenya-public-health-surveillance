@@ -1,0 +1,6 @@
+,suspected_cases,suspected_cases,suspected_cases,suspected_cases,deaths,deaths,deaths,deaths,incidence_per_100k,incidence_per_100k,incidence_per_100k,incidence_per_100k
+,count,median,mean,max,count,median,mean,max,count,median,mean,max
+disease,,,,,,,,,,,,
+Cholera,197,8.0,45.97,330.0,197,0.0,1.09,26.0,197,0.02,0.1,0.69
+Malaria,284,88636.5,83554.8,250511.0,284,36.0,83.59,1181.0,284,186.35,175.67,526.68
+Measles,239,29.0,64.25,843.0,239,0.0,0.29,22.0,239,0.06,0.14,1.77

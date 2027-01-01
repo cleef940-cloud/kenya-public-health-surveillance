@@ -1,0 +1,24 @@
+{
+  "who_incidence_kendall_tau": -0.6,
+  "who_incidence_kendall_p": 0.000017,
+  "who_incidence_lm_slope": -5.73621,
+  "who_incidence_lm_p": 3.091617e-06,
+  "who_incidence_first": 220.635064,
+  "who_incidence_last": 74.721776,
+  "lake_median": 131.732904,
+  "highland_median": 25.406627,
+  "mannwhitney_p": 0.002155,
+  "seasonality_kruskal_p": 0.091224,
+  "cholera_nb": {
+    "status": "fit",
+    "coefficients": [
+      [3.180561, 0.120903, 26.306651, 1.609502e-152],
+      [-0.524305, 0.044868, -11.685477, 1.512282e-31],
+      [1.02761, 0.168148, 6.111356, 9.878782e-10],
+      [0.663758, 0.168762, 3.933096, 0.000084]
+    ],
+    "aic": 1648.627946,
+    "theta": 0.397576
+  },
+  "completeness_note": "Annual IDSR sums are incomplete after 2019 because many weeks are absent from the public extract."
+}

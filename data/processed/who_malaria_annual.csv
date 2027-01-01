@@ -1,0 +1,313 @@
+indicator_code,indicator_name,year,value,value_low,value_high,source,data_status
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2002,20049.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2003,39383.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2004,28328.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2008,839903.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2010,898531.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2011,1002805.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2012,1453471.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2013,2375129.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2014,2851555.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2015,2041277.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2016,3064796.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2017,3607026.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2018,2318090.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2019,5019389.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2020,4069277.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2021,4270769.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2022,4890691.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2023,5619026.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2024,5188371.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_CONF_CASES,Number of confirmed malaria cases,2025,4543254.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2000,220.635064121,172.171792543,278.789586263,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2001,242.763203462,194.399514598,299.867145469,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2002,228.736865384,182.168182694,285.44550967,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2003,222.444769845,174.959006423,278.761923098,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2004,186.360303231,141.416914565,241.105475528,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2005,139.368129004,102.955538874,184.064234493,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2006,126.856654703,93.752210464,168.896065435,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2007,96.051227209,70.680922215,128.137101829,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2008,80.900872412,59.616836058,107.591015037,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2009,78.83317065,57.709080039,104.400872447,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2010,81.527618043,59.547258191,108.208459037,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2011,83.990815291,61.161255897,112.2975275,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2012,86.054523457,62.83620376,115.149443691,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2013,86.772116881,63.400320405,116.454924879,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2014,85.796513638,63.003953297,115.018670426,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2015,82.557542786,60.743548758,109.036674879,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2016,76.482923539,55.525200029,103.016700129,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2017,75.638253079,54.818696032,103.667186406,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2018,73.201728194,52.750090739,98.34412636,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2019,71.704888482,52.137393215,97.335653459,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2020,86.245461828,64.082532231,113.307761716,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2021,91.907567509,66.007538356,124.908122854,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2022,85.18057983,55.902988086,125.75894623,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2023,76.514733677,48.337574827,115.964993821,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2024,73.08872633,42.23958704,119.942967179,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),2025,74.721776349,39.658358185,128.737325075,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2000,41.944477169,36.680613349,47.887209725,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2001,41.588694453,36.547448905,47.433250145,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2002,41.045292084,36.377704092,46.310416537,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2003,38.737411196,34.633670412,43.286887764,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2004,35.579863773,32.154678928,39.43139627,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2005,32.600967179,29.818571008,35.713074502,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2006,30.281263759,27.991539564,32.847380696,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2007,28.896043624,26.968939632,31.072908706,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2008,27.816921804,26.222792323,29.627852896,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2009,27.288548948,25.855634098,28.894631134,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2010,26.835059651,25.515302619,28.354342791,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2011,26.385421122,25.1505778,27.788652169,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2012,25.96819476,24.803818457,27.328466084,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2013,25.471921869,24.378267487,26.75674348,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2014,24.926473526,23.897135464,26.131647566,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2015,24.341386265,23.385739447,25.475420488,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2016,23.809876454,22.933260866,24.887988989,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2017,23.436023974,22.604685396,24.456395529,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2018,23.086373011,22.285689554,24.076272708,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2019,22.856159876,22.049563787,23.840480527,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2020,23.193448045,21.904603975,24.907438302,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2021,23.299877027,21.911279517,25.188341456,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2022,23.232126248,21.752009033,25.289175827,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2023,22.35674579,21.30323926,23.755397685,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2024,22.314979704,21.182618082,23.83891225,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),2025,22.213534571,21.050713395,23.814369105,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2002,20049.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2003,39383.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2004,28328.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2008,839903.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2010,898531.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2011,1002805.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2012,1453471.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2013,2375129.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2014,2851555.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2015,2041277.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2016,3064796.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2017,3607026.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2018,2318090.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2019,5019389.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2020,4069277.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2021,4270769.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2022,4890691.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2023,5619026.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2024,5188371.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG,Number of indigenous malaria cases,2025,4543254.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2000,48767.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2001,48286.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2002,47697.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2003,51842.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2004,25403.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2005,44328.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2006,40079.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2007,285.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2008,1102.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2010,26017.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2011,713.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2012,785.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2013,360.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2014,472.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2015,1500.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2016,603.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2019,858.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2020,742.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2021,753.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2022,219.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2023,1060.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2024,437.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_INDIG_DEATHS,Total number of indigenous malaria deaths,2025,390.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2001,120010.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2002,5550563.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2003,643218.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2004,1169600.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2005,3655576.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2006,7102752.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2007,1996875.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2008,2786742.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2009,2740673.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2010,1176534.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2011,9058461.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2012,4226261.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2013,2441982.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2014,5450064.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2015,11637493.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2016,2005477.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2017,15621773.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2018,2673730.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2019,1797075.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2020,1349895.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2021,17912956.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2022,1724157.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2023,2699483.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2024,15684649.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_ITN_DISTRIBUTED,Total number of ITNs distributed,2025,945613.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2002,20049.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2003,39383.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2004,28328.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2008,839903.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2010,898531.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2011,1002805.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2012,1426719.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2013,2060608.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2014,2415950.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2015,1025508.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2016,1569045.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2017,2215665.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2018,827947.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2019,4656702.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2020,1646648.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2021,1496769.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2022,1127502.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2023,1298652.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2024,1251809.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_POS,Number of malaria positive cases by microscopy,2025,917598.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2002,43643.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2003,96893.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2004,59995.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2010,2384402.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2011,3009051.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2012,4836617.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2013,6606885.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2014,7444865.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2015,7772329.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2016,6167609.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2017,5952353.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2018,4282912.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2020,6591588.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2021,7503911.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2022,6154581.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2023,6738733.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2024,6315094.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,2025,5023320.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2003,39383.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2004,28328.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2008,839903.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2010,898531.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2011,1002805.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2012,1453471.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2013,2335286.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2014,2808931.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2015,2041277.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2016,3064796.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2017,3607026.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2018,2318090.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2019,5019389.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2020,4069277.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2021,4270769.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2022,4890691.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2023,5619026.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2024,5188371.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,2025,4543172.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2000,4216531.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2001,3262931.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2002,3299350.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2003,5298625.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2004,7517213.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2005,9181224.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2006,8926058.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2007,9610691.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2008,0.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2009,8123689.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2010,5173052.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2011,10118007.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2012,7882480.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2013,7415667.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2014,6846974.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2015,6177953.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2016,5582276.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2017,4855050.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2018,8557644.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2019,250969.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2020,3216199.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2021,427117.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2022,341616.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2023,1200356.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2024,41344.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PRES_CASES,Number of presumed malaria cases,2025,104121.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,2025,82.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2012,26752.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2013,314521.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2014,435605.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2015,1015769.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2016,1495751.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2017,1391361.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2018,1490143.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2019,362687.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2020,2012522.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2021,2331988.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2022,3343289.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2023,3939094.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2024,3980696.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),2025,2857250.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2000,4216531.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2001,3262931.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2002,3342993.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2003,5395518.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2004,7577208.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2005,9181224.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2006,9026058.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2007,9610691.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2009,8123689.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2010,7557454.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2011,13127058.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2012,12883521.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2013,14742401.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2014,15204056.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2015,16037285.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2016,16290286.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2017,15362146.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2018,18435472.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2019,8911133.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2020,14060361.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2021,13748015.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2022,13508830.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2023,15965481.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2024,15756542.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_SUSPECTS,Number of suspected malaria cases,2025,13572367.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2000,4216531.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2001,3262931.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2002,3319399.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2003,5338008.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2004,7545541.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2005,9181224.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2006,8926058.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2007,9610691.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2008,839903.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2009,8123689.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2010,6071583.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2011,11120812.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2012,9335951.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2013,9790796.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2014,9698529.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2015,8219230.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2016,8647072.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2017,8462076.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2018,10875734.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2019,5270358.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2020,7285476.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2021,4697886.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2022,5232307.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2023,6819382.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2024,5229715.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),2025,4647375.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2000,48767.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2001,48286.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2002,47697.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2003,51842.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2004,25403.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2005,44328.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2006,40079.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2007,285.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2008,1102.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2010,26017.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2011,713.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2012,785.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2013,360.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2014,472.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2015,1500.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2016,603.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2019,858.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2020,742.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2021,753.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2022,219.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2023,1060.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2024,437.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
+MALARIA_TOTAL_DEATHS,Total number of malaria deaths,2025,390.0,,,WHO GHO via HDX Kenya malaria indicators,observed_or_estimated_as_published
