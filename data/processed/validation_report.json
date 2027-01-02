@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "n_errors": 0,
+  "errors": [],
+  "census_population": 47564296.0,
+  "weekly_rows": 720,
+  "map_counties": 47,
+  "synthetic_line_list_rows": 40000
+}

@@ -1,0 +1,79 @@
+indicator_code,year,value,value_low,value_high,display,source,data_status
+MALARIA_EST_CASES,2000,6760896.0,5276000.0,8543000.0,6 760 896 [5 276 000-8 543 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2001,7675971.0,6147000.0,9482000.0,7 675 971 [6 147 000-9 482 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2002,7463640.0,5944000.0,9314000.0,7 463 640 [5 944 000-9 314 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2003,7485761.0,5888000.0,9381000.0,7 485 761 [5 888 000-9 381 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2004,6469210.0,4909000.0,8370000.0,6 469 210 [4 909 000-8 370 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2005,4988889.0,3685000.0,6589000.0,4 988 889 [3 685 000-6 589 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2006,4681519.0,3460000.0,6233000.0,4 681 519 [3 460 000-6 233 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2007,3653438.0,2688000.0,4874000.0,3 653 438 [2 688 000-4 874 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2008,3171828.0,2337000.0,4218000.0,3 171 828 [2 337 000-4 218 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2009,3185561.0,2332000.0,4219000.0,3 185 561 [2 332 000-4 219 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2010,3391432.0,2477000.0,4501000.0,3 391 432 [2 477 000-4 501 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2011,3591318.0,2615000.0,4802000.0,3 591 318 [2 615 000-4 802 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2012,3776787.0,2758000.0,5054000.0,3 776 787 [2 758 000-5 054 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2013,3903599.0,2852000.0,5239000.0,3 903 599 [2 852 000-5 239 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2014,3951053.0,2901000.0,5297000.0,3 951 053 [2 901 000-5 297 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2015,3887513.0,2860000.0,5134000.0,3 887 513 [2 860 000-5 134 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2016,3681864.0,2673000.0,4959000.0,3 681 864 [2 673 000-4 959 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2017,3721233.0,2697000.0,5100000.0,3 721 233 [2 697 000-5 100 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2018,3675247.0,2648000.0,4938000.0,3 675 247 [2 648 000-4 938 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2019,3671493.0,2670000.0,4984000.0,3 671 493 [2 670 000-4 984 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2020,4503508.0,3346000.0,5917000.0,4 503 508 [3 346 000-5 917 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2021,4891244.0,3513000.0,6648000.0,4 891 244 [3 513 000-6 648 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2022,4621256.0,3033000.0,6823000.0,4 621 256 [3 033 000-6 823 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2023,4234249.0,2675000.0,6417000.0,4 234 249 [2 675 000-6 417 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2024,4124612.0,2384000.0,6769000.0,4 124 612 [2 384 000-6 769 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_CASES,2025,4298930.0,2282000.0,7407000.0,4 298 930 [2 282 000-7 407 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2000,220.635064121,172.171792543,278.789586263,220.64 [172.17-278.79],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2001,242.763203462,194.399514598,299.867145469,242.76 [194.40-299.87],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2002,228.736865384,182.168182694,285.44550967,228.74 [182.17-285.45],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2003,222.444769845,174.959006423,278.761923098,222.44 [174.96-278.76],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2004,186.360303231,141.416914565,241.105475528,186.36 [141.42-241.11],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2005,139.368129004,102.955538874,184.064234493,139.37 [102.96-184.06],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2006,126.856654703,93.752210464,168.896065435,126.86 [93.75-168.90],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2007,96.051227209,70.680922215,128.137101829,96.05 [70.68-128.14],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2008,80.900872412,59.616836058,107.591015037,80.90 [59.62-107.59],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2009,78.83317065,57.709080039,104.400872447,78.83 [57.71-104.40],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2010,81.527618043,59.547258191,108.208459037,81.53 [59.55-108.21],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2011,83.990815291,61.161255897,112.2975275,83.99 [61.16-112.30],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2012,86.054523457,62.83620376,115.149443691,86.05 [62.84-115.15],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2013,86.772116881,63.400320405,116.454924879,86.77 [63.40-116.45],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2014,85.796513638,63.003953297,115.018670426,85.80 [63.00-115.02],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2015,82.557542786,60.743548758,109.036674879,82.56 [60.74-109.04],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2016,76.482923539,55.525200029,103.016700129,76.48 [55.53-103.02],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2017,75.638253079,54.818696032,103.667186406,75.64 [54.82-103.67],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2018,73.201728194,52.750090739,98.34412636,73.20 [52.75-98.34],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2019,71.704888482,52.137393215,97.335653459,71.70 [52.14-97.34],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2020,86.245461828,64.082532231,113.307761716,86.25 [64.08-113.31],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2021,91.907567509,66.007538356,124.908122854,91.91 [66.01-124.91],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2022,85.18057983,55.902988086,125.75894623,85.18 [55.90-125.76],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2023,76.514733677,48.337574827,115.964993821,76.51 [48.34-115.96],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2024,73.08872633,42.23958704,119.942967179,73.09 [42.24-119.94],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_INCIDENCE,2025,74.721776349,39.658358185,128.737325075,74.72 [39.66-128.74],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2000,12853.0,11200.0,14700.0,12 853 [11 200-14 700],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2001,13150.0,11600.0,15000.0,13 150 [11 600-15 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2002,13393.0,11900.0,15100.0,13 393 [11 900-15 100],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2003,13036.0,11700.0,14600.0,13 036 [11 700-14 600],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2004,12351.0,11200.0,13700.0,12 351 [11 200-13 700],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2005,11670.0,10700.0,12800.0,11 670 [10 700-12 800],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2006,11175.0,10300.0,12100.0,11 175 [10 300-12 100],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2007,10991.0,10300.0,11800.0,10 991 [10 300-11 800],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2008,10906.0,10300.0,11600.0,10 906 [10 300-11 600],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2009,11027.0,10400.0,11700.0,11 027 [10 400-11 700],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2010,11163.0,10600.0,11800.0,11 163 [10 600-11 800],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2011,11282.0,10800.0,11900.0,11 282 [10 800-11 900],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2012,11397.0,10900.0,12000.0,11 397 [10 900-12 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2013,11459.0,11000.0,12000.0,11 459 [11 000-12 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2014,11479.0,11000.0,12000.0,11 479 [11 000-12 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2015,11462.0,11000.0,12000.0,11 462 [11 000-12 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2016,11462.0,11000.0,12000.0,11 462 [11 000-12 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2017,11530.0,11100.0,12000.0,11 530 [11 100-12 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2018,11591.0,11200.0,12100.0,11 591 [11 200-12 100],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2019,11703.0,11300.0,12200.0,11 703 [11 300-12 200],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2020,12111.0,11400.0,13000.0,12 111 [11 400-13 000],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2021,12400.0,11700.0,13400.0,12 400 [11 700-13 400],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2022,12604.0,11800.0,13700.0,12 604 [11 800-13 700],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2023,12372.0,11800.0,13100.0,12 372 [11 800-13 100],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2024,12593.0,12000.0,13500.0,12 593 [12 000-13 500],WHO Global Health Observatory API,estimated_or_reported_as_published
+MALARIA_EST_DEATHS,2025,12780.0,12100.0,13700.0,12 780 [12 100-13 700],WHO Global Health Observatory API,estimated_or_reported_as_published

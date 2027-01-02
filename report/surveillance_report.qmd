@@ -1,0 +1,167 @@
+---
+title: "Kenya Public Health Surveillance Analytics"
+subtitle: "Analytical report from public aggregate data"
+date: "2027-01-01"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    embed-resources: true
+    theme: cosmo
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{python}
+import json
+from pathlib import Path
+import pandas as pd
+
+ROOT = Path("..") if Path("../data/processed/weekly_national.csv").exists() else Path(".")
+processed = ROOT / "data" / "processed"
+results = json.loads((ROOT / "outputs" / "results" / "python_analysis.json").read_text())
+r_results = json.loads((ROOT / "outputs" / "results" / "r_analysis.json").read_text())
+weekly = pd.read_csv(processed / "weekly_national.csv", parse_dates=["week_start"])
+completeness = pd.read_csv(processed / "weekly_completeness.csv")
+ranking = pd.read_csv(processed / "sql_results" / "02_county_malaria_ranking.csv")
+gho = pd.read_csv(processed / "gho_malaria_estimates.csv")
+```
+
+## Purpose
+
+This report describes malaria, cholera and measles surveillance patterns in Kenya using public data. It is a portfolio analysis, not an official Ministry of Health bulletin. National weekly counts come from WHO AFRO IDSR extracts. County malaria patterns come from Malaria Atlas Project modelled estimates. County weekly curves and case age-sex pyramids in the dashboard are **synthetic** demonstration series and are not used as evidence in the inferential results below.
+
+## Methods
+
+### Data
+
+The pipeline downloads and cleans:
+
+- WHO AFRO IDSR weekly suspected cases and deaths for malaria, cholera and measles, Kenya, 2019 to the latest published week.
+- WHO Global Health Observatory estimated malaria incidence, cases and deaths.
+- WHO malaria indicators republished by HDX.
+- Malaria Atlas Project Trends release 202608, county modelled *Plasmodium falciparum* clinical incidence.
+- KNBS 2019 census population and age-sex structure.
+- geoBoundaries Kenya county boundaries.
+- World Bank population, water and sanitation indicators for context.
+
+A Zenodo county malaria panel was downloaded and rejected after quality checks: county climate and elevation did not match Kenyan geography. An HDX census CSV was retained only as a cross-check because two county values disagreed with the PDF-checked KNBS extract.
+
+### Cleaning and rates
+
+County names were harmonised to the 47 constitutional counties. WHO epidemiological weeks were dated from the Monday that starts each week. Weekly incidence uses the 2019 census population as the denominator. Missing IDSR weeks were not imputed as zero. Annual IDSR sums after 2019 are therefore incomplete and are not treated as full-year burden.
+
+### Statistics
+
+Descriptive summaries cover weekly cases, deaths, incidence and reporting completeness. Inferential analyses are:
+
+- Mann-Kendall and linear trend tests on WHO estimated malaria incidence, 2000-2025.
+- Kruskal-Wallis test of reported weekly malaria cases across calendar months.
+- Mann-Whitney test comparing 2025 MAP incidence in lake-endemic counties with highland and Nairobi counties.
+- Negative binomial regression of reported cholera week counts on year and seasonal sine/cosine terms.
+
+Python and R implement the trend, seasonality and county comparison independently. The same public tables are also loaded to DuckDB for SQL summaries.
+
+## Results
+
+### Reporting completeness
+
+The 2019 IDSR extract is complete for all three diseases. Completeness falls sharply after 2019. In 2025, malaria weeks reported were `{python} round(results["reporting"]["malaria_2025_completeness"] * 100, 1)`% of expected weeks. Charts and models that use the weekly series therefore describe reported weeks only.
+
+```{python}
+completeness.assign(completeness_percent=(completeness.completeness * 100).round(1))[
+    ["disease", "epi_year", "weeks_reported", "weeks_expected", "completeness_percent"]
+]
+```
+
+### National weekly patterns
+
+```{python}
+summary = (
+    weekly.groupby("disease")[["suspected_cases", "deaths"]]
+    .agg(weeks_reported=("suspected_cases", "count"), median_weekly_cases=("suspected_cases", "median"), total_reported_cases=("suspected_cases", "sum"), total_reported_deaths=("deaths", "sum"))
+    .round(1)
+)
+summary
+```
+
+Malaria dominates the IDSR suspected-case series. Reported cholera weeks include the 2019 and 2022-2023 outbreak periods. Because later years are incomplete, the decline in reported annual totals cannot be read as a complete measure of transmission.
+
+![](../outputs/figures/epicurves_national.png)
+
+![](../outputs/figures/reporting_completeness.png)
+
+### Longer-term malaria trend
+
+WHO estimated malaria incidence fell from `{python} round(results["who_malaria_incidence"]["first_value"], 1)` per 1,000 population at risk in `{python} results["who_malaria_incidence"]["first_year"]` to `{python} round(results["who_malaria_incidence"]["last_value"], 1)` in `{python} results["who_malaria_incidence"]["last_year"]` (published interval `{python} round(results["who_malaria_incidence"]["last_low"], 1)` to `{python} round(results["who_malaria_incidence"]["last_high"], 1)`).
+
+The Mann-Kendall test gives Kendall's tau `{python} round(results["who_malaria_incidence"]["mann_kendall"]["kendall_tau"], 2)` and p = `{python} format(results["who_malaria_incidence"]["mann_kendall"]["p_value"], ".2e")`. A linear trend estimates a change of `{python} round(results["who_malaria_incidence"]["linear_slope_per_year"], 2)` cases per 1,000 per year (p = `{python} format(results["who_malaria_incidence"]["linear_p_value"], ".2e")`). The R replication gives the same slope and a Kendall p-value of `{python} format(r_results["who_incidence_kendall_p"], ".2e")`.
+
+These tests describe the published annual estimates. They do not by themselves identify the contribution of nets, treatment, climate or reporting change. The latest interval remains wide, so the point estimate should not be treated as exact.
+
+![](../outputs/figures/who_malaria_incidence_trend.png)
+
+### Seasonality
+
+Among reported malaria weeks, median weekly suspected cases were highest in month `{python} results["malaria_seasonality"]["peak_month_by_median"]`. The Kruskal-Wallis test across months gives p = `{python} round(results["malaria_seasonality"]["kruskal_p"], 3)`. That result does not meet a 0.05 threshold. Seasonality in this incomplete weekly extract is therefore suggestive rather than conclusive. Missing weeks are concentrated in several later years and may hide the usual malaria calendar.
+
+![](../outputs/figures/malaria_seasonality.png)
+
+### County malaria geography
+
+In the 2025 MAP estimates, modelled incidence is highest in `{python} results["county_malaria_2025"]["highest_county"]` (`{python} round(results["county_malaria_2025"]["highest_incidence_per_1000"], 1)` per 1,000) and lowest in `{python} results["county_malaria_2025"]["lowest_county"]` (`{python} round(results["county_malaria_2025"]["lowest_incidence_per_1000"], 1)` per 1,000). Lake-endemic counties have a median of `{python} round(results["county_malaria_2025"]["lake_median_per_1000"], 1)` per 1,000, compared with `{python} round(results["county_malaria_2025"]["highland_median_per_1000"], 1)` in the highland and Nairobi group. The one-sided Mann-Whitney test gives p = `{python} format(results["county_malaria_2025"]["mannwhitney_p"], ".2e")`.
+
+This contrast matches the established epidemiology of malaria in Kenya: high burden around Lake Victoria and the coast, and much lower modelled incidence in Nairobi and the central highlands. MAP values are modelled clinical incidence, not county IDSR notifications.
+
+```{python}
+ranking.head(10)[["incidence_rank", "county", "incidence_per_1000", "modelled_cases", "population_2019"]]
+```
+
+![](../outputs/figures/r_county_malaria_choropleth.png)
+
+### Cholera counts on reported weeks
+
+A negative binomial model on `{python} results["cholera_negative_binomial"]["n_weeks"]` reported cholera weeks finds a negative year coefficient (`{python} round(results["cholera_negative_binomial"]["params"]["year_c"], 2)`, p = `{python} format(results["cholera_negative_binomial"]["pvalues"]["year_c"], ".2e")`) and significant seasonal terms. The year coefficient describes counts in weeks that appear in the public extract. Reporting completeness also changed over the same period, so the model is not evidence that cholera risk itself fell by that amount. The 2019 extract, which is complete, contains `{python} int(results["reporting"]["cholera_2019_cases"])` suspected cholera cases.
+
+## Public-health interpretation
+
+1. Malaria remains the dominant condition in the public IDSR extract, and WHO estimates show a long decline in incidence since 2000, with a wide uncertainty interval in the latest year.
+2. County malaria burden is geographically concentrated. Lake-endemic and coastal counties remain the priority for prevention, diagnosis and treatment coverage.
+3. Cholera appears in the national weekly series as outbreak waves rather than as a steady endemic count. Preparedness should stay focused on known hotspot counties and on water and sanitation gaps. World Bank figures for 2024 put basic drinking water at about 66% and basic sanitation at about 41%.
+4. Measles suspected cases continue to be reported in the weekly extract and warrant routine immunisation follow-up, especially where reporting is incomplete.
+5. The public weekly extract after 2019 is too incomplete for confident annual trend statements from IDSR alone. Completeness itself is a surveillance finding.
+
+## Recommendations
+
+- Publish or restore a complete weekly county series, with explicit zero-reporting, so annual totals and outbreak detection are not distorted by missing weeks.
+- Keep malaria control resources concentrated in high-incidence lake and coastal counties, and maintain highland surveillance so low-transmission counties can detect resurgence.
+- Pair cholera preparedness with WASH investment in counties that have repeatedly reported outbreaks.
+- Interpret suspected-case counts separately from confirmed or estimated burden. Suspected malaria notifications are not the same indicator as WHO estimated cases.
+- Do not use the synthetic county or age-sex files in this repository for operational decisions.
+
+## Limitations
+
+- No confidential or public line list with county, age and sex was available. Dashboard county-week curves and case pyramids are synthetic and labelled as such.
+- IDSR suspected cases depend on care-seeking, testing and reporting. They are not incidence.
+- Many weeks after 2019 are absent from the public IDSR extract. Absence is treated as missing, not as zero.
+- Incidence denominators use the 2019 census, not annual county population projections.
+- MAP county estimates are modelled and have their own uncertainty, which is not fully displayed in the dashboard map.
+- The cholera regression is vulnerable to changing reporting completeness.
+- Census age-sex structure is from 2019 and is used only for the population pyramid and for calibrating synthetic case pyramids.
+
+## Reproducibility
+
+From the repository root:
+
+```bash
+python3 -m pip install -r requirements.txt
+make pipeline
+make test
+make analysis
+make report
+make dashboard
+```
+
+Sources, licences and download dates are recorded in `data/README.md` and `data/raw/download_manifest.json`.

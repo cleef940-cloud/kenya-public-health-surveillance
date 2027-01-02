@@ -1,0 +1,69 @@
+{
+  "who_malaria_incidence": {
+    "first_year": 2000,
+    "first_value": 220.635064121,
+    "last_year": 2025,
+    "last_value": 74.721776349,
+    "last_low": 39.658358185,
+    "last_high": 128.737325075,
+    "mann_kendall": {
+      "n": 26,
+      "S": -195.0,
+      "z": -4.276060845717154,
+      "p_value": 1.902292520972182e-05,
+      "kendall_tau": -0.6000000000000001
+    },
+    "linear_slope_per_year": -5.736210085816752,
+    "linear_p_value": 3.0916173999093346e-06,
+    "linear_r": -0.7766280937446668,
+    "interpretation": "WHO estimated malaria incidence declined over the published series. The Mann-Kendall test and linear trend are descriptive of the annual estimates, which already incorporate model uncertainty shown by the published intervals."
+  },
+  "malaria_seasonality": {
+    "kruskal_h": 17.604456500262813,
+    "kruskal_p": 0.09122412526087094,
+    "peak_month_by_median": 9,
+    "note": "Computed on reported IDSR weeks only. Missing weeks were not imputed as zero."
+  },
+  "county_malaria_2025": {
+    "year": 2025,
+    "highest_county": "Busia",
+    "highest_incidence_per_1000": 187.038075736941,
+    "lowest_county": "Nyandarua",
+    "lowest_incidence_per_1000": 0.467736075601799,
+    "lake_median_per_1000": 131.73290382528097,
+    "highland_median_per_1000": 25.406627295355598,
+    "mannwhitney_u": 40.0,
+    "mannwhitney_p": 0.000777000777000777,
+    "note": "MAP estimates are modelled clinical incidence, not IDSR notifications."
+  },
+  "cholera_negative_binomial": {
+    "n_weeks": 197,
+    "params": {
+      "const": 3.180564448327893,
+      "year_c": -0.5243057835905951,
+      "sin_week": 1.0275787125187203,
+      "cos_week": 0.6637699826869411,
+      "alpha": 2.515222083396897
+    },
+    "pvalues": {
+      "const": 1.846663228872888e-151,
+      "year_c": 1.5491471218822075e-16,
+      "sin_week": 9.709192791025275e-09,
+      "cos_week": 0.00020796418687044904,
+      "alpha": 1.0415369865382558e-24
+    },
+    "aic": 1648.627945836296,
+    "note": "Model fitted only to weeks present in the IDSR extract. Missing weeks are not zeros. Coefficients describe reported-week counts, not a complete national series."
+  },
+  "reporting": {
+    "malaria_2019_weeks": 52,
+    "malaria_2025_completeness": 0.33962264150943394,
+    "cholera_2019_cases": 3282.0,
+    "cholera_2023_reported_cases": 3563.0
+  },
+  "population_2019": 47564296.0,
+  "who_total_malaria_cases_latest": {
+    "year": 2025,
+    "value": 4647375.0
+  }
+}

@@ -1,0 +1,800 @@
+county,age_group,male,female,total,source,data_status
+Baringo,0-4,48508,46523,95031,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,10-14,52385,49207,101592,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,15-19,42324,38624,80948,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,20-24,30588,31257,61845,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,25-29,22893,24365,47258,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,30-34,19379,20461,39840,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,35-39,14650,14075,28725,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,40-44,12493,12028,24521,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,45-49,10663,10827,21490,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,5-9,50876,48679,99555,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,50-54,7668,8157,15825,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,55-59,6439,6702,13141,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,60-64,5613,5618,11231,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,65-69,4369,4529,8898,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,70-74,3620,3882,7502,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,75-79,1679,2022,3701,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Baringo,80+,2174,3471,5645,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,0-4,56267,54709,110976,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,10-14,65946,65402,131348,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,15-19,56100,53909,110009,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,20-24,38235,42957,81192,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,25-29,30834,35152,65986,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,30-34,28889,34198,63087,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,35-39,21777,17259,39036,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,40-44,18625,17586,36211,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,45-49,16332,16009,32341,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,5-9,62410,60050,122460,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,50-54,9458,9360,18818,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,55-59,8555,9696,18251,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,60-64,6935,7191,14126,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,65-69,5089,5578,10667,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,70-74,4035,4470,8505,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,75-79,1956,2860,4816,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bomet,80+,2841,4991,7832,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,0-4,109105,110069,219174,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,10-14,133033,133921,266954,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,15-19,109337,106485,215822,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,20-24,65615,74162,139777,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,25-29,49457,59132,108589,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,30-34,46615,57000,103615,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,35-39,35762,35486,71248,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,40-44,32035,34866,66901,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,45-49,26584,26841,53425,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,5-9,126822,126486,253308,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,50-54,19025,22101,41126,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,55-59,18428,21266,39694,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,60-64,14478,16289,30767,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,65-69,9746,11977,21723,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,70-74,6750,8655,15405,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,75-79,4028,5840,9868,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Bungoma,80+,5319,7812,13131,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,0-4,56315,56989,113304,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,10-14,68818,70116,138934,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,15-19,58701,58591,117292,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,20-24,35585,41185,76770,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,25-29,25695,32882,58577,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,30-34,24264,31172,55436,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,35-39,19550,19912,39462,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,40-44,17277,18941,36218,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,45-49,12967,14344,27311,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,5-9,62835,64448,127283,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,50-54,10622,13675,24297,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,55-59,9737,12585,22322,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,60-64,7951,10164,18115,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,65-69,5651,7565,13216,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,70-74,4437,5992,10429,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,75-79,2520,3634,6154,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Busia,80+,3322,5202,8524,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,0-4,30586,30346,60932,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,10-14,32906,32635,65541,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,15-19,28140,27112,55252,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,20-24,21407,21459,42866,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,25-29,16283,16699,32982,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,30-34,13918,15030,28948,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,35-39,10791,9851,20642,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,40-44,9336,8865,18201,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,45-49,8304,8070,16374,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,5-9,32772,31929,64701,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,50-54,5084,5279,10363,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,55-59,5075,5291,10366,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,60-64,3997,4085,8082,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,65-69,3329,3302,6631,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,70-74,2415,2847,5262,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,75-79,1322,1729,3051,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Elgeyo-Marakwet,80+,1652,2621,4273,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,0-4,31158,30389,61547,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,10-14,34415,33553,67968,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,15-19,32531,30933,63464,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,20-24,26611,26230,52841,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,25-29,23182,21978,45160,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,30-34,23223,23511,46734,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,35-39,21514,20592,42106,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,40-44,18717,17609,36326,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,45-49,15450,15036,30486,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,5-9,30623,30246,60869,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,50-54,12077,12655,24732,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,55-59,10836,11553,22389,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,60-64,7389,7785,15174,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,65-69,6470,6885,13355,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,70-74,4141,5652,9793,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,75-79,2220,3133,5353,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Embu,80+,3647,6624,10271,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,0-4,57026,54590,111616,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,10-14,78734,57929,136663,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,15-19,70575,47520,118095,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,20-24,46171,38902,85073,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,25-29,32776,30492,63268,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,30-34,26678,25831,52509,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,35-39,18052,18630,36682,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,40-44,17725,14648,32373,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,45-49,10825,8457,19282,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,5-9,71027,64189,135216,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,50-54,10280,7112,17392,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,55-59,5339,4004,9343,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,60-64,5633,3787,9420,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,65-69,2780,2017,4797,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,70-74,2635,1964,4599,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,75-79,1033,675,1708,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Garissa,80+,1682,1596,3278,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,0-4,78031,77663,155694,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,10-14,90967,90367,181334,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,15-19,68870,67917,136787,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,20-24,43397,52595,95992,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,25-29,32978,42526,75504,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,30-34,31462,42841,74303,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,35-39,25557,24384,49941,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,40-44,21424,22575,43999,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,45-49,14437,17715,32152,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,5-9,83119,83842,166961,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,50-54,10261,13315,23576,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,55-59,10083,14417,24500,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,60-64,9141,12654,21795,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,65-69,7191,10161,17352,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,70-74,5894,8340,14234,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,75-79,2811,4583,7394,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Homa Bay,80+,3934,6466,10400,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,0-4,20445,20172,40617,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,10-14,20489,18425,38914,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,15-19,17008,14146,31154,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,20-24,12442,12281,24723,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,25-29,10436,10040,20476,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,30-34,9506,9044,18550,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,35-39,6803,5884,12687,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,40-44,5454,4327,9781,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,45-49,3847,3276,7123,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,5-9,21069,20076,41145,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,50-54,3023,2455,5478,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,55-59,2435,2395,4830,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,60-64,2441,1960,4401,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,65-69,1399,1212,2611,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,70-74,1237,1185,2422,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,75-79,589,523,1112,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Isiolo,80+,886,1082,1968,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,0-4,78943,77385,156328,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,10-14,63973,65659,129632,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,15-19,49647,51721,101368,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,20-24,54143,64676,118819,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,25-29,55664,59489,115153,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,30-34,49549,50284,99833,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,35-39,37290,33284,70574,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,40-44,28158,25175,53333,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,45-49,22305,18734,41039,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,5-9,73245,72350,145595,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,50-54,15555,13269,28824,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,55-59,10289,9333,19622,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,60-64,7031,6896,13927,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,65-69,4441,4280,8721,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,70-74,3302,3490,6792,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,75-79,1596,1802,3398,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kajiado,80+,1954,2869,4823,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,0-4,112360,113559,225919,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,10-14,144975,147002,291977,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,15-19,120265,118406,238671,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,20-24,70440,79144,149584,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,25-29,50363,63950,114313,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,30-34,50695,66096,116791,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,35-39,41408,43063,84471,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,40-44,38070,42651,80721,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,45-49,30545,33453,63998,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,5-9,134230,134555,268785,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,50-54,24415,29797,54212,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,55-59,22399,27417,49816,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,60-64,19330,23048,42378,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,65-69,14387,17267,31654,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,70-74,10503,12321,22824,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,75-79,5649,8419,14068,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kakamega,80+,7083,10243,17326,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,0-4,55337,54221,109558,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,10-14,63690,63327,127017,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,15-19,54356,52834,107190,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,20-24,40859,44718,85577,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,25-29,35200,38165,73365,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,30-34,33214,36896,70110,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,35-39,24852,20073,44925,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,40-44,21427,19070,40497,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,45-49,18017,16654,34671,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,5-9,59701,58524,118225,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,50-54,10719,10352,21071,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,55-59,10000,10711,20711,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,60-64,7694,8043,15737,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,65-69,6078,5885,11963,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,70-74,4756,4401,9157,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,75-79,2043,2517,4560,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kericho,80+,2788,4614,7402,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,0-4,140129,138012,278141,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,10-14,113216,114114,227330,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,15-19,101799,110122,211921,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,20-24,122974,145119,268093,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,25-29,122818,131143,253961,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,30-34,112118,117478,229596,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,35-39,90232,91096,181328,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,40-44,73113,69940,143053,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,45-49,58582,54018,112600,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,5-9,120985,120815,241800,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,50-54,42612,40104,82716,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,55-59,31759,30232,61991,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,60-64,19630,19355,38985,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,65-69,14543,15432,29975,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,70-74,11176,12420,23596,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,75-79,5183,8337,13520,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kiambu,80+,6247,12699,18946,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,0-4,100919,99912,200831,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,10-14,103579,103193,206772,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,15-19,87265,85085,172350,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,20-24,63687,71704,135391,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,25-29,51335,60525,111860,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,30-34,41577,54385,95962,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,35-39,31026,32187,63213,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,40-44,29246,33860,63106,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,45-49,23908,22598,46506,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,5-9,103727,102458,206185,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,50-54,17809,18232,36041,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,55-59,14330,15716,30046,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,60-64,11712,17882,29594,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,65-69,9900,11435,21335,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,70-74,6441,8860,15301,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,75-79,3726,5000,8726,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kilifi,80+,3896,6630,10526,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,0-4,28836,28655,57491,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,10-14,30601,30395,60996,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,15-19,29637,28432,58069,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,20-24,23042,23586,46628,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,25-29,20721,21433,42154,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,30-34,24114,25634,49748,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,35-39,24522,24698,49220,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,40-44,21621,21154,42775,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,45-49,18253,17714,35967,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,5-9,28749,28536,57285,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,50-54,14939,14573,29512,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,55-59,12496,12485,24981,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,60-64,7918,7956,15874,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,65-69,6445,6982,13427,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,70-74,4631,6053,10684,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,75-79,2225,3239,5464,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kirinyaga,80+,3257,6839,10096,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,0-4,71813,71694,143507,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,10-14,98067,97319,195386,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,15-19,75142,75025,150167,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,20-24,45597,56929,102526,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,25-29,39271,51801,91072,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,30-34,39158,54522,93680,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,35-39,30178,30559,60737,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,40-44,26770,26848,53618,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,45-49,21495,26405,47900,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,5-9,86080,85870,171950,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,50-54,14914,14594,29508,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,55-59,18077,20538,38615,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,60-64,14127,16584,30711,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,65-69,9754,11775,21529,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,70-74,7030,8514,15544,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,75-79,3439,4438,7877,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisii,80+,4857,7616,12473,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,0-4,70200,70870,141070,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,10-14,81818,82705,164523,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,15-19,66211,68693,134904,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,20-24,51057,61983,113040,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,25-29,44356,52430,96786,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,30-34,42146,48152,90298,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,35-39,33546,29237,62783,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,40-44,27219,23924,51143,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,45-49,18030,16384,34414,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,5-9,73732,73933,147665,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,50-54,13022,14459,27481,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,55-59,11174,13958,25132,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,60-64,9552,12144,21696,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,65-69,7294,9273,16567,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,70-74,5733,7035,12768,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,75-79,2611,4040,6651,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kisumu,80+,3229,5374,8603,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,0-4,63572,62618,126190,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,10-14,87724,85722,173446,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,15-19,77545,73603,151148,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,20-24,42988,45732,88720,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,25-29,31275,36234,67509,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,30-34,30247,38444,68691,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,35-39,26006,30672,56678,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,40-44,23761,27583,51344,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,45-49,21883,25769,47652,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,5-9,73007,71465,144472,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,50-54,15717,18102,33819,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,55-59,13776,15928,29704,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,60-64,11532,13472,25004,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,65-69,10209,12418,22627,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,70-74,7705,11751,19456,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,75-79,4549,5970,10519,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kitui,80+,7503,11662,19165,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,0-4,65529,64761,130290,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,10-14,63198,62091,125289,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,15-19,49416,47688,97104,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,20-24,32703,39092,71795,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,25-29,28302,34388,62690,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,30-34,24738,30715,55453,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,35-39,19315,20499,39814,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,40-44,18245,19570,37815,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,45-49,14780,13753,28533,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,5-9,66699,65043,131742,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,50-54,10743,8758,19501,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,55-59,8584,8180,16764,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,60-64,7574,9391,16965,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,65-69,6281,6572,12853,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,70-74,4170,5267,9437,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,75-79,2272,2344,4616,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Kwale,80+,2566,3563,6129,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,0-4,33156,32385,65541,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,10-14,33372,31925,65297,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,15-19,29265,27195,56460,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,20-24,21069,22501,43570,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,25-29,18205,19068,37273,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,30-34,17892,19335,37227,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,35-39,15676,14944,30620,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,40-44,13668,13084,26752,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,45-49,11319,10920,22239,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,5-9,32430,31814,64244,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,50-54,9179,9081,18260,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,55-59,7538,7714,15252,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,60-64,5101,5466,10567,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,65-69,4059,4505,8564,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,70-74,3481,3756,7237,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,75-79,1864,2378,4242,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Laikipia,80+,2163,3029,5192,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,0-4,9604,9134,18738,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,10-14,9492,8981,18473,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,15-19,7923,7229,15152,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,20-24,7134,6036,13170,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,25-29,6553,5083,11636,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,30-34,5674,4882,10556,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,35-39,4301,3560,7861,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,40-44,3896,3190,7086,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,45-49,3273,2597,5870,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,5-9,9505,9241,18746,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,50-54,2326,1847,4173,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,55-59,1972,1796,3768,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,60-64,1527,1451,2978,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,65-69,1154,1043,2197,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,70-74,892,846,1738,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,75-79,435,365,800,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Lamu,80+,439,531,970,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,0-4,74088,72770,146858,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,10-14,84081,82134,166215,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,15-19,75280,71840,147120,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,20-24,65216,65975,131191,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,25-29,58218,58769,116987,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,30-34,56392,57783,114175,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,35-39,48810,47027,95837,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,40-44,41665,40046,81711,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,45-49,34014,30876,64890,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,5-9,76471,74089,150560,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,50-54,23944,23562,47506,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,55-59,20955,21631,42586,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,60-64,18177,18549,36726,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,65-69,12831,15250,28081,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,70-74,8979,10993,19972,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,75-79,4167,6914,11081,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Machakos,80+,7407,12977,20384,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,0-4,48733,47692,96425,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,10-14,68944,67449,136393,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,15-19,63932,58927,122859,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,20-24,41258,38517,79775,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,25-29,32837,33047,65884,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,30-34,31681,34578,66259,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,35-39,28031,28496,56527,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,40-44,24757,25171,49928,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,45-49,22546,24309,46855,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,5-9,56559,54843,111402,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,50-54,16128,16432,32560,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,55-59,13776,15467,29243,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,60-64,12605,14219,26824,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,65-69,10276,12723,22999,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,70-74,7478,9551,17029,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,75-79,3680,5691,9371,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Makueni,80+,6466,10826,17292,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,0-4,74529,86562,161091,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,10-14,78625,70848,149473,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,15-19,58915,49429,108344,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,20-24,35881,36802,72683,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,25-29,26435,28474,54909,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,30-34,22063,22745,44808,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,35-39,13753,15169,28922,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,40-44,14487,12445,26932,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,45-49,8241,6502,14743,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,5-9,78585,86574,165159,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,50-54,7287,5207,12494,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,55-59,4205,3197,7402,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,60-64,4659,3183,7842,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,65-69,2266,1526,3792,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,70-74,2246,1789,4035,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,75-79,989,585,1574,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mandera,80+,1807,1407,3214,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,0-4,35196,33964,69160,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,10-14,37949,33482,71431,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,15-19,32358,24841,57199,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,20-24,22745,20209,42954,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,25-29,18572,16139,34711,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,30-34,14743,13113,27856,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,35-39,9472,7957,17429,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,40-44,8718,6797,15515,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,45-49,5966,5209,11175,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,5-9,38235,36981,75216,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,50-54,5241,4490,9731,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,55-59,3566,3327,6893,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,60-64,3526,3078,6604,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,65-69,2093,1920,4013,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,70-74,2422,2194,4616,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,75-79,935,808,1743,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Marsabit,80+,1807,1708,3515,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,0-4,85384,84878,170262,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,10-14,97842,97080,194922,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,15-19,81866,83385,165251,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,20-24,64934,67176,132110,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,25-29,56368,56462,112830,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,30-34,57082,60428,117510,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,35-39,53003,50953,103956,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,40-44,44922,41124,86046,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,45-49,35815,35146,70961,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,5-9,87982,87068,175050,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,50-54,24760,23349,48109,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,55-59,22436,23555,45991,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,60-64,17297,18641,35938,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,65-69,14021,15419,29440,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,70-74,10957,13682,24639,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,75-79,5294,6713,12007,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Meru,80+,7719,12902,20621,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,0-4,80137,81289,161426,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,10-14,89402,90228,179630,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,15-19,66844,67834,134678,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,20-24,44983,55855,100838,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,25-29,35961,43876,79837,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,30-34,32393,40183,72576,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,35-39,24516,22864,47380,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,40-44,20201,20485,40686,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,45-49,15074,16694,31768,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,5-9,85481,86241,171722,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,50-54,10121,11988,22109,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,55-59,8818,11694,20512,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,60-64,7489,9620,17109,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,65-69,5428,7529,12957,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,70-74,4160,5607,9767,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,75-79,2212,3443,5655,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Migori,80+,2962,4772,7734,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,0-4,74725,73178,147903,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,10-14,57144,58280,115424,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,15-19,47544,53189,100733,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,20-24,63822,75911,139733,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,25-29,69827,72801,142628,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,30-34,61353,60864,122217,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,35-39,47078,42035,89113,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,40-44,40098,31720,71818,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,45-49,30665,21602,52267,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,5-9,64527,65459,129986,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,50-54,19855,13602,33457,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,55-59,13871,10201,24072,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,60-64,8649,7385,16034,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,65-69,5391,4852,10243,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,70-74,3076,3319,6395,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,75-79,1436,1609,3045,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Mombasa,80+,1182,2027,3209,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,0-4,55695,54819,110514,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,10-14,59951,57807,117758,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,15-19,55307,50160,105467,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,20-24,38214,37212,75426,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,25-29,31823,32975,64798,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,30-34,35380,36354,71734,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,35-39,34374,34523,68897,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,40-44,31951,31021,62972,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,45-49,28548,28255,56803,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,5-9,57564,56687,114251,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,50-54,22188,23528,45716,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,55-59,20187,22035,42222,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,60-64,14624,15823,30447,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,65-69,13356,14856,28212,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,70-74,11534,13123,24657,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,75-79,5793,9160,14953,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Murang'a,80+,7443,14325,21768,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,0-4,264099,260888,524987,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,10-14,185008,193542,378550,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,15-19,159098,192755,351853,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,20-24,249534,313485,563019,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,25-29,282703,300845,583548,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,30-34,249476,245994,495470,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,35-39,181801,163995,345796,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,40-44,139278,113884,253162,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,45-49,100719,74213,174932,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,5-9,215230,217482,432712,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,50-54,66217,47732,113949,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,55-59,44739,31862,76601,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,60-64,24901,19083,43984,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,65-69,14458,11925,26383,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,70-74,8569,7785,16354,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,75-79,3475,3962,7437,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nairobi,80+,3073,4875,7948,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,0-4,138017,135314,273331,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,10-14,138271,136219,274490,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,15-19,119280,116178,235458,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,20-24,103326,108930,212256,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,25-29,86502,94315,180817,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,30-34,81279,89498,170777,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,35-39,65698,64480,130178,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,40-44,56047,51924,107971,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,45-49,45618,42614,88232,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,5-9,135252,132242,267494,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,50-54,32047,30965,63012,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,55-59,25322,25376,50698,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,60-64,16781,17059,33840,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,65-69,13259,13295,26554,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,70-74,9725,10321,20046,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,75-79,4863,6772,11635,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nakuru,80+,5954,9323,15277,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,0-4,53291,52679,105970,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,10-14,63723,62390,126113,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,15-19,55370,53371,108741,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,20-24,39138,41307,80445,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,25-29,30974,34366,65340,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,30-34,30576,34531,65107,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,35-39,23955,21144,45099,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,40-44,21156,19734,40890,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,45-49,17645,16966,34611,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,5-9,58511,57623,116134,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,50-54,11823,11982,23805,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,55-59,10355,11081,21436,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,60-64,8043,8005,16048,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,65-69,6051,6585,12636,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,70-74,4349,4690,9039,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,75-79,2758,3231,5989,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nandi,80+,3541,4743,8284,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,0-4,94411,93485,187896,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,10-14,91053,88364,179417,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,15-19,64783,60040,124823,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,20-24,47288,53325,100613,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,25-29,38968,43987,82955,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,30-34,35217,38085,73302,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,35-39,25713,22974,48687,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,40-44,21649,20566,42215,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,45-49,17961,16646,34607,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,5-9,100521,98516,199037,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,50-54,12052,11450,23502,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,55-59,8889,9464,18353,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,60-64,6958,7415,14373,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,65-69,4993,4650,9643,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,70-74,3858,4195,8053,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,75-79,2065,2150,4215,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Narok,80+,2656,3489,6145,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,0-4,32197,32257,64454,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,10-14,47226,46267,93493,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,15-19,35426,34967,70393,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,20-24,19932,24374,44306,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,25-29,17562,24136,41698,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,30-34,18498,27048,45546,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,35-39,15200,15575,30775,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,40-44,14084,14819,28903,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,45-49,11526,13127,24653,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,5-9,39604,39153,78757,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,50-54,8228,7859,16087,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,55-59,9861,10267,20128,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,60-64,7813,8198,16011,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,65-69,5102,5767,10869,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,70-74,4028,4626,8654,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,75-79,1925,2339,4264,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyamira,80+,2694,3874,6568,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,0-4,35356,34632,69988,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,10-14,42540,40333,82873,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,15-19,39433,36135,75568,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,20-24,24219,24244,48463,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,25-29,18837,20089,38926,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,30-34,19622,22409,42031,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,35-39,18748,20476,39224,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,40-44,16905,18189,35094,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,45-49,15468,16761,32229,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,5-9,37963,36940,74903,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,50-54,12802,13932,26734,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,55-59,10751,11505,22256,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,60-64,6859,7193,14052,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,65-69,5368,5951,11319,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,70-74,4334,5344,9678,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,75-79,2485,4229,6714,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyandarua,80+,3328,4884,8212,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,0-4,37016,36082,73098,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,10-14,39043,37479,76522,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,15-19,37969,35558,73527,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,20-24,29778,29391,59169,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,25-29,24018,25279,49297,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,30-34,26380,28205,54585,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,35-39,25905,27229,53134,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,40-44,23836,24202,48038,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,45-49,21774,21794,43568,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,5-9,37766,37313,75079,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,50-54,18644,20024,38668,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,55-59,15916,16562,32478,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,60-64,10311,11207,21518,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,65-69,8661,9507,18168,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,70-74,7986,9208,17194,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,75-79,3991,6447,10438,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Nyeri,80+,5289,9353,14642,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,0-4,25461,25220,50681,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,10-14,25063,23280,48343,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,15-19,19865,16313,36178,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,20-24,14308,14940,29248,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,25-29,10989,11505,22494,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,30-34,8384,9313,17697,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,35-39,5302,5466,10768,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,40-44,5322,4710,10032,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,45-49,4110,4214,8324,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,5-9,26796,26167,52963,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,50-54,2667,2830,5497,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,55-59,2089,2108,4197,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,60-64,2194,2425,4619,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,65-69,1246,1547,2793,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,70-74,1350,1560,2910,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,75-79,688,748,1436,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Samburu,80+,939,1199,2138,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,0-4,60867,60791,121658,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,10-14,76049,75099,151148,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,15-19,59306,58076,117382,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,20-24,36412,43237,79649,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,25-29,28810,36496,65306,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,30-34,29232,36089,65321,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,35-39,23916,23653,47569,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,40-44,20143,21014,41157,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,45-49,14254,16305,30559,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,5-9,68743,69093,137836,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,50-54,11400,15502,26902,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,55-59,10235,15211,25446,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,60-64,9450,14319,23769,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,65-69,8101,12241,20342,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,70-74,6669,9897,16566,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,75-79,3383,6058,9441,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Siaya,80+,4685,8405,13090,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,0-4,19389,19300,38689,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,10-14,20159,19671,39830,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,15-19,17879,16947,34826,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,20-24,14759,14456,29215,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,25-29,13347,12810,26157,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,30-34,12923,11960,24883,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,35-39,11654,10161,21815,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,40-44,10127,8614,18741,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,45-49,8726,7729,16455,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,5-9,18742,18621,37363,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,50-54,6772,5862,12634,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,55-59,5532,5715,11247,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,60-64,4493,4584,9077,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,65-69,3592,3635,7227,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,70-74,2353,2867,5220,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,75-79,1325,1635,2960,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Taita Taveta,80+,1563,2759,4322,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,0-4,27172,26006,53178,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,10-14,23719,22971,46690,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,15-19,16872,16060,32932,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,20-24,12958,14218,27176,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,25-29,10420,11740,22160,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,30-34,8428,9491,17919,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,35-39,6876,6624,13500,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,40-44,5773,5387,11160,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,45-49,4907,4795,9702,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,5-9,27091,25878,52969,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,50-54,3643,3450,7093,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,55-59,3123,2927,6050,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,60-64,2843,2759,5602,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,65-69,1751,1865,3616,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,70-74,1362,1542,2904,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,75-79,708,654,1362,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tana River,80+,899,1023,1922,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,0-4,20169,20215,40384,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,10-14,24240,23884,48124,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,15-19,21548,21153,42701,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,20-24,15386,16256,31642,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,25-29,13060,13789,26849,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,30-34,13294,14618,27912,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,35-39,12140,12283,24423,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,40-44,10749,10499,21248,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,45-49,9895,10095,19990,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,5-9,21714,21488,43202,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,50-54,7012,6737,13749,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,55-59,6864,7050,13914,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,60-64,5531,5576,11107,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,65-69,4345,4848,9193,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,70-74,3365,4295,7660,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,75-79,1780,2303,4083,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Tharaka-Nithi,80+,2667,4312,6979,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,0-4,65326,64232,129558,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,10-14,75156,74192,149348,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,15-19,63629,60915,124544,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,20-24,40757,44351,85108,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,25-29,31725,36224,67949,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,30-34,30115,34425,64540,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,35-39,24055,23253,47308,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,40-44,21786,22284,44070,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,45-49,16867,16809,33676,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,5-9,71635,71287,142922,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,50-54,12519,13417,25936,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,55-59,10888,12207,23095,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,60-64,8807,9082,17889,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,65-69,6137,6540,12677,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,70-74,4371,4778,9149,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,75-79,2347,3060,5407,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Trans Nzoia,80+,2986,4147,7133,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,0-4,66151,65278,131429,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,10-14,75113,67145,142258,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,15-19,66923,52400,119323,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,20-24,50983,43607,94590,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,25-29,38856,36961,75817,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,30-34,27944,29351,57295,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,35-39,19355,20632,39987,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,40-44,16749,16319,33068,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,45-49,11855,11777,23632,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,5-9,74039,71086,145125,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,50-54,8915,8472,17387,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,55-59,5674,6335,12009,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,60-64,5453,6355,11808,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,65-69,3555,4543,8098,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,70-74,3271,4252,7523,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,75-79,1574,2013,3587,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Turkana,80+,1676,2340,4016,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,0-4,70346,69877,140223,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,10-14,73326,73534,146860,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,15-19,65665,66266,131931,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,20-24,61489,66126,127615,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,25-29,52140,54055,106195,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,30-34,45310,48143,93453,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,35-39,35385,32833,68218,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,40-44,29544,27058,56602,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,45-49,23685,21676,45361,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,5-9,70942,69610,140552,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,50-54,15566,14210,29776,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,55-59,12344,12432,24776,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,60-64,8519,8462,16981,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,65-69,6187,6456,12643,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,70-74,4223,4474,8697,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,75-79,2505,3212,5717,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Uasin Gishu,80+,3084,4462,7546,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,0-4,32055,32583,64638,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,10-14,43681,43978,87659,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,15-19,37459,36461,73920,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,20-24,20885,22194,43079,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,25-29,14657,17859,32516,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,30-34,14932,18485,33417,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,35-39,13306,14471,27777,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,40-44,12376,13716,26092,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,45-49,10608,11408,22016,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,5-9,38867,39257,78124,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,50-54,8841,10723,19564,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,55-59,8302,10600,18902,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,60-64,8195,9798,17993,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,65-69,6959,8137,15096,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,70-74,5582,6180,11762,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,75-79,3027,4297,7324,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Vihiga,80+,3940,6173,10113,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,0-4,61536,61291,122827,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,10-14,73206,59172,132378,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,15-19,56965,41882,98847,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,20-24,33630,31970,65600,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,25-29,27184,28929,56113,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,30-34,23791,23888,47679,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,35-39,16236,16577,32813,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,40-44,16832,13063,29895,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,45-49,9418,6405,15823,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,5-9,70385,67049,137434,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,50-54,9066,5132,14198,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,55-59,4826,3109,7935,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,60-64,5216,2814,8030,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,65-69,2369,1386,3755,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,70-74,2287,1523,3810,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,75-79,1023,529,1552,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+Wajir,80+,1403,1120,2523,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,0-4,57159,56831,113990,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,10-14,47848,47326,95174,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,15-19,34691,33090,67781,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,20-24,25111,28462,53573,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,25-29,20153,21956,42109,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,30-34,17134,18395,35529,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,35-39,11105,11033,22138,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,40-44,9719,9729,19448,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,45-49,8630,8370,17000,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,5-9,54103,54220,108323,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,50-54,5795,5871,11666,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,55-59,4118,4270,8388,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,60-64,3742,4500,8242,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,65-69,2980,3772,6752,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,70-74,2456,3052,5508,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,75-79,1117,1410,2527,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census
+West Pokot,80+,1150,1925,3075,"KNBS 2019 census Volume III, county single-year ages aggregated to 5-year groups",observed_census

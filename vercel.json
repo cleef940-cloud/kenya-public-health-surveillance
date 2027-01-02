@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "python scripts/slim_python_bundle.py",
+  "functions": {
+    "app.py": {
+      "excludeFiles": "{data/raw/**,data/reference/**,data/processed/sql_results/**,data/processed/synthetic_line_list.csv,data/processed/surveillance.duckdb,report/**,powerbi/**,analysis/**,tests/**,outputs/**,docs/**,sql/**,src/**,.github/**}"
+    }
+  }
+}

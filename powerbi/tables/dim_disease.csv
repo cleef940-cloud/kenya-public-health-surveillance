@@ -1,0 +1,4 @@
+disease_key,disease,case_definition
+1,Malaria,IDSR suspected malaria
+2,Cholera,IDSR suspected cholera
+3,Measles,IDSR suspected measles

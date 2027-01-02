@@ -1,0 +1,14 @@
+[project]
+name = "kenya-surveillance"
+version = "1.0.0"
+requires-python = ">=3.12"
+# Hosted dashboard runtime only. The full analysis environment stays in requirements.txt.
+dependencies = [
+    "pandas==3.1.2",
+    "plotly==7.3.0",
+    "streamlit==1.69.0",
+    "uvicorn==0.58.0",
+]
+
+[tool.vercel]
+entrypoint = "app:app"

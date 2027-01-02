@@ -1,0 +1,39 @@
+table,column,description,unit_or_values,data_status
+county_population,county,Canonical county name,47 Kenya counties,observed_census
+county_population,population_2019,KNBS 2019 census population,persons,observed_census
+county_population,male_2019,KNBS 2019 census male population,persons,observed_census
+county_population,female_2019,KNBS 2019 census female population,persons,observed_census
+county_population,intersex_2019,KNBS 2019 census intersex population,persons,observed_census
+county_population,households_2019,Census households,households,observed_census
+county_population,land_area_km2,County land area,square kilometres,observed_census
+county_population,density_per_km2,Census population density,persons per square kilometre,observed_census
+county_age_sex,age_group,Five-year age group aggregated from single years,0-4 ... 80+,observed_census
+county_age_sex,male,Male census population in the age group,persons,observed_census
+county_age_sex,female,Female census population in the age group,persons,observed_census
+weekly_national,disease,Malaria, Cholera or Measles,category,observed_aggregate
+weekly_national,epi_year,WHO epidemiological year,year,observed_aggregate
+weekly_national,epi_week,WHO epidemiological week,1-53,observed_aggregate
+weekly_national,week_start,Monday starting the WHO epidemiological week,date,derived
+weekly_national,suspected_cases,IDSR suspected cases reported for the week,cases,observed_aggregate
+weekly_national,deaths,IDSR deaths reported for the week,deaths,observed_aggregate
+weekly_national,cfr,Deaths divided by suspected cases,proportion,derived
+weekly_national,incidence_per_100k,Weekly suspected cases per 100000 using the 2019 census denominator,per 100000,derived
+weekly_completeness,weeks_reported,Weeks present in the public IDSR extract,count,derived
+weekly_completeness,weeks_missing,Expected WHO weeks absent from the extract,count,derived
+weekly_completeness,completeness,weeks_reported / weeks_expected,proportion,derived
+map_malaria_county,incidence_per_1000,MAP modelled P. falciparum clinical incidence,cases per 1000,modelled_estimate
+map_malaria_county,incidence_per_100k,MAP modelled incidence converted to per 100000,cases per 100000,modelled_estimate
+map_malaria_county,modelled_cases,MAP modelled P. falciparum clinical cases,cases,modelled_estimate
+gho_malaria_estimates,indicator_code,WHO GHO indicator code,MALARIA_EST_CASES / INCIDENCE / DEATHS,estimated
+gho_malaria_estimates,value,Published point estimate,indicator-specific,estimated
+gho_malaria_estimates,value_low,Published lower bound,indicator-specific,estimated
+gho_malaria_estimates,value_high,Published upper bound,indicator-specific,estimated
+who_malaria_annual,indicator_code,WHO malaria indicator from the HDX Kenya extract,code,published
+worldbank_indicators,indicator_code,World Bank WDI indicator code,code,published
+synthetic_county_week,synthetic_cases,County allocation of the national weekly total,cases,SYNTHETIC
+synthetic_county_week,national_observed_cases,Observed national IDSR suspected cases for that week,cases,observed_aggregate
+synthetic_county_week,data_status,Always SYNTHETIC,SYNTHETIC,SYNTHETIC
+synthetic_age_sex_week,synthetic_cases,Synthetic cases by county, week, age group and sex,cases,SYNTHETIC
+synthetic_line_list,synthetic_case_id,Demonstration record identifier,SYN-######,SYNTHETIC
+synthetic_line_list,warning,States that the row is not an observed patient record,text,SYNTHETIC
+hdx_census_crosscheck,total_difference,HDX county total minus PDF-checked KNBS total,persons,quality_check
